@@ -1,0 +1,17 @@
+[
+  {
+    "identifiant": "karim",
+    "nom": "Karim",
+    "niveau": "tous"
+  },
+  {
+    "identifiant": "marie",
+    "nom": "Marie",
+    "niveau": "managers"
+  },
+  {
+    "identifiant": "referent",
+    "nom": "Le référent",
+    "niveau": "managers"
+  }
+]

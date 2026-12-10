@@ -1,0 +1,22 @@
+# Configuration de l'interface securun.
+
+[client]
+# "none" : le navigateur n'affiche qu'un message d'erreur générique, sans type, sans
+# message ni trace ; les détails restent dans la console du serveur.
+showErrorDetails = "none"
+
+[browser]
+# Aucune statistique d'utilisation envoyée à Streamlit.
+gatherUsageStats = false
+
+[server]
+# Écoute uniquement sur la machine locale, sur un seul port. Les protections XSRF et
+# CORS gardent leur réglage par défaut (activées).
+address = "127.0.0.1"
+port = 8501
+# Taille maximale (en Mo) d'un message envoyé par le serveur au navigateur. Au-delà,
+# Streamlit remplace le contenu par un message d'erreur au lieu de l'envoyer. Nos
+# réponses font au plus quelques Ko : 1 Mo au lieu de 200 limite le volume qu'une page
+# peut pousser. Les messages envoyés par le navigateur sont plafonnés par un autre
+# réglage (maxWidgetStateSize), laissé par défaut.
+maxMessageSize = 1

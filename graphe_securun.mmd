@@ -1,0 +1,35 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	connexion(connexion)
+	debit(debit)
+	saisie(saisie)
+	recherche(recherche)
+	seuil(seuil)
+	rediger(rediger)
+	verification(verification)
+	finalisation(finalisation)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> connexion;
+	connexion -.-> __end__;
+	connexion -.-> debit;
+	debit -.-> __end__;
+	debit -.-> saisie;
+	recherche -.-> __end__;
+	recherche -.-> seuil;
+	rediger -.-> __end__;
+	rediger -.-> verification;
+	saisie -.-> __end__;
+	saisie -.-> recherche;
+	seuil -.-> __end__;
+	seuil -.-> rediger;
+	verification -.-> __end__;
+	verification -.-> finalisation;
+	finalisation --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

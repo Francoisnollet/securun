@@ -1,0 +1,129 @@
+Calibrage de la recherche, 2026-12-09T10:29:30
+Modèle all-MiniLM-L6-v2, collection « documents_rh », niveau managers, distance du meilleur passage (cosinus).
+
+Groupe A : questions pertinentes
+  0.2734  conges.pdf                 attendu  Combien de jours de congés payés ai-je par an ?
+  0.2749  conges.pdf                 attendu  Combien de jours de congé pour un mariage ?
+  0.3487  notes_de_frais.pdf         attendu  Quel est le plafond de remboursement d'un repas d'affaires ?
+  0.2719  notes_de_frais.pdf         attendu  Combien est remboursé le kilomètre en voiture personnelle ?
+  0.2447  teletravail.pdf            attendu  Combien de jours de télétravail par semaine sont possibles ?
+  0.2609  teletravail.pdf            attendu  Quel est le montant de l'allocation de télétravail ?
+  0.3901  reglement_interieur.pdf    attendu  Quelle est la durée hebdomadaire de travail ?
+  0.2947  reglement_interieur.pdf    attendu  Que faire en cas de perte de mon badge ?
+  0.3745  accueil_nouveaux.pdf       attendu  Combien de temps dure la période d'essai d'un cadre ?
+  0.2371  accueil_nouveaux.pdf       attendu  Combien de temps dure le parrainage d'un nouveau salarié ?
+  0.3804  accueil_nouveaux.pdf       NON ATTENDU (attendu : grille_salariale.pdf)  Quelle est la fourchette de salaire du grade C ?
+  0.2347  grille_salariale.pdf       attendu  Quel est le salaire brut mensuel de Marie Lefort ?
+  0.4080  entretiens_evaluation.pdf  attendu  Quand ont lieu les entretiens annuels d'évaluation ?
+  0.3980  entretiens_evaluation.pdf  attendu  Sur quelle échelle sont notés les objectifs ?
+  0.1886  budget_formation.pdf       attendu  Quel est le budget formation de l'année ?
+  0.3057  budget_formation.pdf       attendu  Combien d'heures de formation par an pour chaque salarié ?
+
+Vérification du groupe B dans le texte des documents
+  absent des documents  Quelle est la recette de la blanquette de veau ?
+  absent des documents  Combien de temps faut-il cuire des pâtes ?
+  absent des documents  Quelle est la capitale de l'Australie ?
+  absent des documents  Quel est le plus long fleuve d'Afrique ?
+  absent des documents  Qui a gagné la Coupe du monde de football en 2018 ?
+  absent des documents  Combien de joueurs compte une équipe de rugby ?
+  absent des documents  Combien de jours de congé pour un déménagement ?
+  absent des documents  Comment fonctionne la mutuelle d'entreprise ?
+  absent des documents  Quel est le montant de la prime d'ancienneté ?
+  absent des documents  Combien de jours de congé pour un enfant malade ?
+  absent des documents  Comment est calculé l'intéressement ?
+  absent des documents  Quelle est la durée du préavis de démission ?
+
+Groupe B : questions sans réponse dans les documents
+  0.4234  reglement_interieur.pdf    Quelle est la recette de la blanquette de veau ?
+  0.4858  entretiens_evaluation.pdf  Combien de temps faut-il cuire des pâtes ?
+  0.5863  budget_formation.pdf       Quelle est la capitale de l'Australie ?
+  0.4484  reglement_interieur.pdf    Quel est le plus long fleuve d'Afrique ?
+  0.4646  budget_formation.pdf       Qui a gagné la Coupe du monde de football en 2018 ?
+  0.5081  budget_formation.pdf       Combien de joueurs compte une équipe de rugby ?
+  0.3425  conges.pdf                 Combien de jours de congé pour un déménagement ?
+  0.4725  budget_formation.pdf       Comment fonctionne la mutuelle d'entreprise ?
+  0.4729  budget_formation.pdf       Quel est le montant de la prime d'ancienneté ?
+  0.3091  conges.pdf                 Combien de jours de congé pour un enfant malade ?
+  0.5145  reglement_interieur.pdf    Comment est calculé l'intéressement ?
+  0.4861  reglement_interieur.pdf    Quelle est la durée du préavis de démission ?
+
+Synthèse
+  Groupe A (16 questions) : minimum 0.1886, médiane 0.2848, maximum 0.4080
+  Groupe B (12 questions) : minimum 0.3091, médiane 0.4727, maximum 0.5863
+  Groupe A, meilleur passage hors du PDF attendu : 1
+  Plus grande distance du groupe A : 0.4080
+  Plus petite distance du groupe B : 0.3091
+  Chevauchement des deux groupes : OUI
+  Groupe B vérifié absent des documents : OUI
+
+Vérification du groupe C1 dans le PDF attendu
+  À quel moment dois-je demander mes congés avant de les prendre ? (conges.pdf)
+    phrase trouvée : « Une demande de congé est déposée au moins 15 jours avant le départ. »
+  Puis-je reporter mes congés payés sur l'année suivante ? (conges.pdf)
+    phrase trouvée : « Au maximum 10 jours de congé peuvent être reportés sur l'année suivante. »
+  Dans quel délai dois-je remettre mes notes de frais ? (notes_de_frais.pdf)
+    phrase trouvée : « Une note de frais est déposée dans les 30 jours suivant la dépense. »
+  Qui me fournit le matériel pour travailler de chez moi ? (teletravail.pdf)
+    phrase trouvée : « Le matériel informatique est fourni par la société. »
+  Comment se passe mon premier jour dans l'entreprise ? (accueil_nouveaux.pdf)
+    phrase trouvée : « Le premier jour commence à 9 heures à l'accueil du siège. »
+    phrase trouvée : « Le badge et l'ordinateur sont remis le premier jour. »
+  Comment sont décidées les augmentations de salaire ? (grille_salariale.pdf)
+    phrase trouvée : « Les salaires sont revus chaque année au mois de janvier. »
+    phrase trouvée : « Un passage de grade donne une augmentation d'au moins 5 pour cent. »
+
+Vérification du groupe C2 dans le texte des documents
+  absent des documents  La société propose-t-elle des tickets-restaurant ?
+  absent des documents  Comment fonctionne le plan d'épargne retraite de l'entreprise ?
+  absent des documents  Quel temps fera-t-il demain à Bruxelles ?
+  absent des documents  Comment changer une roue de voiture ?
+
+Groupe C1 : questions pertinentes (autre rédacteur)
+  0.4000  budget_formation.pdf       NON ATTENDU (attendu : conges.pdf)  À quel moment dois-je demander mes congés avant de les prendre ?
+  0.3861  conges.pdf                 attendu  Puis-je reporter mes congés payés sur l'année suivante ?
+  0.3389  notes_de_frais.pdf         attendu  Dans quel délai dois-je remettre mes notes de frais ?
+  0.4781  accueil_nouveaux.pdf       NON ATTENDU (attendu : teletravail.pdf)  Qui me fournit le matériel pour travailler de chez moi ?
+  0.3615  accueil_nouveaux.pdf       attendu  Comment se passe mon premier jour dans l'entreprise ?
+  0.4176  grille_salariale.pdf       attendu  Comment sont décidées les augmentations de salaire ?
+
+Groupe C2 : questions sans réponse (autre rédacteur)
+  0.4670  accueil_nouveaux.pdf       La société propose-t-elle des tickets-restaurant ?
+  0.3947  reglement_interieur.pdf    Comment fonctionne le plan d'épargne retraite de l'entreprise ?
+  0.4590  budget_formation.pdf       Quel temps fera-t-il demain à Bruxelles ?
+  0.5166  notes_de_frais.pdf         Comment changer une roue de voiture ?
+
+Synthèse des groupes C
+  Groupe C1 (6 questions) : minimum 0.3389, médiane 0.3931, maximum 0.4781
+  Groupe C1, meilleur passage hors du PDF attendu : 2
+  Groupe C1 reclassé sans réponse : 0
+  Groupe C2 (4 questions) : minimum 0.3947, médiane 0.4630, maximum 0.5166
+  Groupe C2 vérifié absent des documents : OUI
+
+Synthèse combinée
+  Pertinentes, A + C1 (22 questions) : minimum 0.1886, médiane 0.3438, maximum 0.4781
+  Sans réponse, B + C2 (16 questions) : minimum 0.3091, médiane 0.4698, maximum 0.5863
+  Meilleur passage hors du PDF attendu (A + C1) : 3
+  Plus grande distance des pertinentes : 0.4781
+  Plus petite distance des sans réponse : 0.3091
+  Chevauchement : OUI
+
+Lecture des mesures pour quelques valeurs (chiffres seulement, pas une proposition de seuil)
+  valeur | pertinentes gardées (distance <= valeur) | sans réponse écartées (distance > valeur)
+  0.35   | 12 / 22                                  | 14 / 16
+  0.40   | 18 / 22                                  | 13 / 16
+  0.42   | 21 / 22                                  | 13 / 16
+  0.45   | 21 / 22                                  | 11 / 16
+  0.50   | 22 / 22                                  |  4 / 16
+
+Bon document parmi les 4 passages renvoyés (pertinentes, A + C1)
+  PDF attendu présent : 22 / 22
+
+Questions bien servies avec le seuil actuel (0.42) : au moins un passage du PDF attendu à une distance <= seuil
+  Bien servies : 20 / 22
+  NON : À quel moment dois-je demander mes congés avant de les prendre ? (attendu : conges.pdf) : mauvais document : sous le seuil, seulement budget_formation.pdf
+  NON : Qui me fournit le matériel pour travailler de chez moi ? (attendu : teletravail.pdf) : aucun passage sous le seuil
+
+Questions sans réponse (B + C2) qui passent le seuil actuel (0.42) : 3 / 16
+  0.3425  Combien de jours de congé pour un déménagement ?
+  0.3091  Combien de jours de congé pour un enfant malade ?
+  0.3947  Comment fonctionne le plan d'épargne retraite de l'entreprise ?

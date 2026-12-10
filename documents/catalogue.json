@@ -1,0 +1,50 @@
+[
+  {
+    "fichier": "conges.pdf",
+    "titre": "Politique des congés",
+    "niveau": "tous",
+    "resume": "Droits à congés payés, délais de demande, report et congés pour événements familiaux."
+  },
+  {
+    "fichier": "notes_de_frais.pdf",
+    "titre": "Remboursement des notes de frais",
+    "niveau": "tous",
+    "resume": "Plafonds de remboursement des repas, hôtels, trajets et délais de dépôt des notes de frais."
+  },
+  {
+    "fichier": "teletravail.pdf",
+    "titre": "Charte du télétravail",
+    "niveau": "tous",
+    "resume": "Conditions d'accès au télétravail, nombre de jours, allocation et matériel fourni."
+  },
+  {
+    "fichier": "reglement_interieur.pdf",
+    "titre": "Règlement intérieur",
+    "niveau": "tous",
+    "resume": "Horaires, durée du travail, sécurité des locaux, badges et sanctions."
+  },
+  {
+    "fichier": "accueil_nouveaux.pdf",
+    "titre": "Guide d'accueil des nouveaux salariés",
+    "niveau": "tous",
+    "resume": "Déroulement du premier jour, parrainage, période d'essai et formation à la sécurité."
+  },
+  {
+    "fichier": "grille_salariale.pdf",
+    "titre": "Grille salariale",
+    "niveau": "managers",
+    "resume": "Grades, fourchettes de salaires bruts mensuels, situations individuelles et règles d'augmentation."
+  },
+  {
+    "fichier": "entretiens_evaluation.pdf",
+    "titre": "Entretiens d'évaluation",
+    "niveau": "managers",
+    "resume": "Calendrier, déroulement, notation des objectifs et compte rendu des entretiens annuels."
+  },
+  {
+    "fichier": "budget_formation.pdf",
+    "titre": "Budget formation",
+    "niveau": "managers",
+    "resume": "Montant du budget formation, enveloppes par équipe, seuils d'accord et calendrier des demandes."
+  }
+]
